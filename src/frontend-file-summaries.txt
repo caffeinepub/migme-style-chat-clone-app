@@ -1,0 +1,17 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication flow, user registration check, and renders either the login screen, registration page, or main chat page based on user state.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profile management, room operations, and messaging with command parsing and execution support.",
+  "frontend/src/pages/RegistrationPage.tsx": "User registration page with username and bio input, displaying validation errors from backend when username is already taken.",
+  "frontend/src/pages/ChatPage.tsx": "Main chat application layout that combines header, sidebar, chat room, and footer components with room selection state management.",
+  "frontend/src/components/Header.tsx": "Application header with MigMe branding, sidebar toggle, and user dropdown menu for profile access and logout functionality.",
+  "frontend/src/components/Sidebar.tsx": "Collapsible sidebar with tabbed interface showing user's joined rooms and all available rooms, plus create room button.",
+  "frontend/src/components/RoomList.tsx": "Reusable room list component displaying rooms with icons (public/private), join buttons, and selection highlighting.",
+  "frontend/src/components/CreateRoomDialog.tsx": "Modal dialog for creating new chat rooms with name input and public/private type selection.",
+  "frontend/src/components/ChatRoom.tsx": "Main chat interface displaying room header with admin badge, scrollable message history, and message input with command execution support for /notif command (admin-only).",
+  "frontend/src/components/MessageItem.tsx": "Individual message component displaying username and content with special styling for notification messages (bold, highlighted with bell icon) and other system messages.",
+  "frontend/src/components/ProfileDialog.tsx": "Modal dialog for viewing and editing user profile with username display, editable bio, photo gallery display, and image upload functionality to external API with URL storage in backend.",
+  "frontend/src/components/Footer.tsx": "Application footer with copyright notice and caffeine.ai attribution link.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for vibrant purple-pink gradient theme matching MigMe nostalgic aesthetic.",
+  "vercel.json": "Vercel deployment configuration for React Vite SPA with proper routing rewrites and asset caching headers.",
+  "frontend/.env.example": "Environment variable template for configurable external upload API endpoint URL."
+}
